@@ -1,11 +1,11 @@
 {
-  "version": "0.3.72",
-  "notes": "Obi's spot on the stage stays where you drag it, the words box shows only Obi's words, and Obi tries again instead of going quiet when the repeat catcher throws out his line. In a buyout the card search opens in a pop-up so the stack stays big, the newest card sits at the top, and a card you create shows its picture right away. The create screen takes any web link, a card with any link can still be edited and saved in its panel, and in cloud mode a new card keeps its link and its Bought from.",
-  "pub_date": "2026-11-28T22:25:19.734Z",
+  "version": "0.3.73",
+  "notes": "Inventory has a Movement filter: Fast shows cards with 10 or more sales in the last 30 days, Turbo the ones selling 5 or more a day, and a TCGplayer profit column shows what each card nets after TCGplayer's cut minus what you paid. Buyouts, Add Card and lots have a Language picker, so a Korean or Chinese card prices off eBay sales in its own language.",
+  "pub_date": "2026-11-29T03:26:33.758Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVUbzlEY2srWEl1QTdBRXc3UUQrbVJHY1dwdVVkcVNiSXdKd2pFaE9qd2E5YUpBSHFNaEdUZlVKYnZXZU4rM2ZXQ0ZrYUVhSHljdEEwNlZyY0E2TmhlUlhJbVhrdmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTA0NjIyCWZpbGU6QmVuY2htYXJrIFRDR18wLjMuNzJfeDY0LXNldHVwLmV4ZQoxSk84YXNVbk1iTFFtUGhsRVJnazBNSVRtK0RXMUZRbHJ0M1dDL01Vd2d0a3VXNXFwYjFzWVJxRG5UcTVWTTl6WnVWZzdoZnFjSkFzY09nMkIrMU9Cdz09Cg==",
-      "url": "https://github.com/fluffymcgooglypoo-art/benchmark-tcg-updates/releases/download/v0.3.72/Benchmark.TCG_0.3.72_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVUbzlEY2srWERFWUh2TEJCOXliVUxtNXZySWFGakhEZW4vVkJkQllvTDlYcmFta3IvM0RNZ2Fabml2NUJFTmNzckp1ZUxmL3dFVnJDRlJoRnVibmQwNUpLTCtzaHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTE4MTI2CWZpbGU6QmVuY2htYXJrIFRDR18wLjMuNzNfeDY0LXNldHVwLmV4ZQpSYzFuSDFNVFY4VkxsYjFOWTlMOHRZa3I0enpQQWpiejU5MDFXOFBFTS8yVFpMTXFoZXBpZDlYektMaFlTZXd1TnR5NzdVbVBvUGRHQlJta3NBRVlEUT09Cg==",
+      "url": "https://github.com/fluffymcgooglypoo-art/benchmark-tcg-updates/releases/download/v0.3.73/Benchmark.TCG_0.3.73_x64-setup.exe"
     }
   }
 }
