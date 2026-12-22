@@ -1,11 +1,11 @@
 {
-  "version": "0.3.74",
-  "notes": "Search finds a card by any of its words. Each card shows what sold by day, and TCGplayer and eBay listings sit in their own lists. Old eBay sales count only on cards with few TCGplayer sales, graded slabs never count toward a raw card, and a condition with no sales of its own is priced from the card's other conditions. PSA and Beckett slabs look up inside the app. The Challenge box has a microphone. The catch game text can be dragged into place, and Start Stream turns the stream box on.",
-  "pub_date": "2026-12-20T23:18:23.166Z",
+  "version": "0.3.75",
+  "notes": "Ship tab: search buyers, ship orders from different buyers in one box, split one label between the orders in it, and put donated giveaway cards in the winner box so its insurance counts them. Orders: a percent off, a discount or a new total on a paid order, a profit breakdown, and the right card count. P&L counts the shipping buyers paid. Benchmark Pricing: chips for cards rising or falling by percent, and a Benchmark that follows the cheapest copy from a reputable seller. Show Mode shows the card name instead of a code, Stream Mode shows the same price as the stream, and the header no longer says Offline when you are online.",
+  "pub_date": "2026-12-22T23:22:58.067Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVUbzlEY2srWE1qeVozQmIyY0EzS3p6eUpQNEozc2tuOElHUm0rZmNLNFpub2VXanZaQjJKWlkxQlc3dEhobi9tdUl1dlo4Qnp6amZGQU9OUUxxSVBVbENlZUNFVmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA4NTA2CWZpbGU6QmVuY2htYXJrIFRDR18wLjMuNzRfeDY0LXNldHVwLmV4ZQpRZ2E0UThrTTVsUEZFUThHRzNLei9RTzJEeVdtYVpueHJsenNjbklBeUhocGo1OGRaQnJPNjFEVVB6bGJ0NUs4MjRVR1BXZjBLdkVLOHhJRGladDVDUT09Cg==",
-      "url": "https://github.com/fluffymcgooglypoo-art/benchmark-tcg-updates/releases/download/v0.3.74/Benchmark.TCG_0.3.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVUbzlEY2srWEJhTzNPOGFZRWR3eGpKT1RCODFzczBRZmFGNEwxck1hZkVORER4QUc1OXp3RWlQbkZNbVI1ZXF1OE15eEd3OEZQRDVCdERFRWx1dC9RS29KOUgwZkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc4MzI0CWZpbGU6QmVuY2htYXJrIFRDR18wLjMuNzVfeDY0LXNldHVwLmV4ZQpWSFBIZ2ovK2c1L1JlNTVWSzFtNUlTS1hFRUZxOFI1cXZHMDNUZVpXWDdIeVkvSGJnMlhPM2lyVFB3N25LdThzZnB3SlYxWkN4aEQyZlozRS8vSkhCUT09Cg==",
+      "url": "https://github.com/fluffymcgooglypoo-art/benchmark-tcg-updates/releases/download/v0.3.75/Benchmark.TCG_0.3.75_x64-setup.exe"
     }
   }
 }
