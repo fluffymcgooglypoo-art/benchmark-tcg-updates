@@ -1,11 +1,11 @@
 {
-  "version": "0.3.75",
-  "notes": "Ship tab: search buyers, ship orders from different buyers in one box, split one label between the orders in it, and put donated giveaway cards in the winner box so its insurance counts them. Orders: a percent off, a discount or a new total on a paid order, a profit breakdown, and the right card count. P&L counts the shipping buyers paid. Benchmark Pricing: chips for cards rising or falling by percent, and a Benchmark that follows the cheapest copy from a reputable seller. Show Mode shows the card name instead of a code, Stream Mode shows the same price as the stream, and the header no longer says Offline when you are online.",
-  "pub_date": "2026-12-22T23:22:58.067Z",
+  "version": "0.3.76",
+  "notes": "Tabs open right away on what you last saw and catch up behind the scenes; a sold card with no cost now counts 80 percent of its sale price as cost, past sales included; start a new order on the Orders page without a stream; click a Benchmark price to see why",
+  "pub_date": "2026-12-23T02:36:39.596Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVUbzlEY2srWEJhTzNPOGFZRWR3eGpKT1RCODFzczBRZmFGNEwxck1hZkVORER4QUc1OXp3RWlQbkZNbVI1ZXF1OE15eEd3OEZQRDVCdERFRWx1dC9RS29KOUgwZkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc4MzI0CWZpbGU6QmVuY2htYXJrIFRDR18wLjMuNzVfeDY0LXNldHVwLmV4ZQpWSFBIZ2ovK2c1L1JlNTVWSzFtNUlTS1hFRUZxOFI1cXZHMDNUZVpXWDdIeVkvSGJnMlhPM2lyVFB3N25LdThzZnB3SlYxWkN4aEQyZlozRS8vSkhCUT09Cg==",
-      "url": "https://github.com/fluffymcgooglypoo-art/benchmark-tcg-updates/releases/download/v0.3.75/Benchmark.TCG_0.3.75_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRbFVUbzlEY2srWEVzbWpNbmxnMFhtaVl4QjhKdm4wQWtyd0NPa09YVUp0K0FiNjFuYkwxeGgxUGdUVzVZc05JL3NiUEFlUlRQclY4WEJsdlJPWEw2WW1MelNnOEQ2emdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTkwMzc4CWZpbGU6QmVuY2htYXJrIFRDR18wLjMuNzZfeDY0LXNldHVwLmV4ZQo1UmtucTdBelQ4WHBobC8wdmd5a29GQTFDOHp5Njl1eWsyMXVJV2hPRVRRM3g2NFFmemFyem12SHAwRkhqZWJRWEE5NnJoUWRRYjBLbmM4b0NJOVJBQT09Cg==",
+      "url": "https://github.com/fluffymcgooglypoo-art/benchmark-tcg-updates/releases/download/v0.3.76/Benchmark.TCG_0.3.76_x64-setup.exe"
     }
   }
 }
